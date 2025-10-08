@@ -1,0 +1,13 @@
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\bin\Debug\QuanLyShopGauBong.exe.config
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\bin\Debug\QuanLyShopGauBong.exe
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\bin\Debug\QuanLyShopGauBong.pdb
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\bin\Debug\QuanLyShopGauBong.xml
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.vbprojResolveAssemblyReference.cache
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.FormLogin.resources
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.FormMain.resources
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.FormRegister.resources
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.Resources.resources
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.vbproj.GenerateResource.Cache
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.exe
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.xml
+C:\Users\admin-pc\Desktop\CHI\QuanLyShopGauBong\QuanLyShopGauBong\obj\Debug\QuanLyShopGauBong.pdb
